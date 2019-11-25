@@ -8,3 +8,7 @@
 - [Game Boy](https://github.com/MiSTer-LLAPI/Gameboy_MiSTer)
 - [GBA](https://github.com/MiSTer-LLAPI/GBA_MiSTer)
 - [Turbografx-16](https://github.com/MiSTer-LLAPI/TurboGrafx16_MiSTer)
+
+### Arcade Cores
+
+- [Pacman](https://github.com/MiSTer-LLAPI/Arcade-Pacman_MiSTer)
