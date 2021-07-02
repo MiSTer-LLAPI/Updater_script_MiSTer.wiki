@@ -8,7 +8,7 @@
 - [Sega Master System](https://github.com/MiSTer-LLAPI/SMS_MiSTer)
 - [Game Boy](https://github.com/MiSTer-LLAPI/Gameboy_MiSTer)
 - [GBA](https://github.com/MiSTer-LLAPI/GBA_MiSTer)
-- [GBA2P](https://github.com/MiSTer-LLAPI/GBA_MiSTer/tree/GBA2P)
+- [GBA2P](https://github.com/MiSTer-LLAPI/GBA_MiSTer/tree/GBA2P_LLAPI)
 - [Turbografx-16](https://github.com/MiSTer-LLAPI/TurboGrafx16_MiSTer)
 
 ### Arcade Cores
