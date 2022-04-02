@@ -1,7 +1,5 @@
 ### Cores
 
-### Console
-
 - [NES](https://github.com/MiSTer-LLAPI/NES_MiSTer)
 - [SNES](https://github.com/MiSTer-LLAPI/SNES_MiSTer)
 - [Genesis](https://github.com/MiSTer-LLAPI/Genesis_MiSTer)
