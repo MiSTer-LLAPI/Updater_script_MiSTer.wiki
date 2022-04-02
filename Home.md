@@ -13,6 +13,6 @@
 - [GBA2P](https://github.com/MiSTer-LLAPI/GBA_MiSTer/tree/GBA2P_LLAPI)
 - [Turbografx-16](https://github.com/MiSTer-LLAPI/TurboGrafx16_MiSTer)
 
-### Arcade
+### Arcade Cores
 
 - [Pacman](https://github.com/MiSTer-LLAPI/Arcade-Pacman_MiSTer)
