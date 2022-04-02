@@ -1,5 +1,7 @@
 ### Cores
 
+### Console
+
 - [NES](https://github.com/MiSTer-LLAPI/NES_MiSTer)
 - [SNES](https://github.com/MiSTer-LLAPI/SNES_MiSTer)
 - [Genesis](https://github.com/MiSTer-LLAPI/Genesis_MiSTer)
@@ -11,6 +13,6 @@
 - [GBA2P](https://github.com/MiSTer-LLAPI/GBA_MiSTer/tree/GBA2P_LLAPI)
 - [Turbografx-16](https://github.com/MiSTer-LLAPI/TurboGrafx16_MiSTer)
 
-### Arcade Cores
+### Arcade
 
 - [Pacman](https://github.com/MiSTer-LLAPI/Arcade-Pacman_MiSTer)
