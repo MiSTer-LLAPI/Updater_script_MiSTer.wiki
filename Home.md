@@ -15,3 +15,4 @@
 
 - [Pacman](https://github.com/MiSTer-LLAPI/Arcade-Pacman_MiSTer)
 - [Irem M62](https://github.com/MiSTer-LLAPI/Arcade-IremM62_MiSTer)
+- [Sega System 1](https://github.com/MiSTer-LLAPI/Arcade-SEGASYS1_MiSTer)
