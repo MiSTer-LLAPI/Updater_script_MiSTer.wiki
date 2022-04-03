@@ -14,3 +14,4 @@
 ### Arcade Cores
 
 - [Pacman](https://github.com/MiSTer-LLAPI/Arcade-Pacman_MiSTer)
+- [Irem M62](https://github.com/MiSTer-LLAPI/Arcade-IremM62_MiSTer)
