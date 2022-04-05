@@ -1,4 +1,4 @@
-### Arcade Cores
+### Cores
 
 - [Pacman](https://github.com/MiSTer-LLAPI/Arcade-Pacman_MiSTer)
 - [Donkey Kong](https://github.com/MiSTer-LLAPI/Arcade-DonkeyKong_MiSTer)
