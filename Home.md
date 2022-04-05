@@ -11,5 +11,4 @@
 - [GBA2P](https://github.com/MiSTer-LLAPI/GBA_MiSTer/tree/GBA2P_LLAPI)
 - [Turbografx-16](https://github.com/MiSTer-LLAPI/TurboGrafx16_MiSTer)
 - [Atari 7800](https://github.com/MiSTer-LLAPI/Atari7800_MiSTer)
-
 - [Arcade cores](https://github.com/MiSTer-LLAPI/Updater_script_MiSTer/wiki/Arcade-Cores-List)
