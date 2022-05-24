@@ -4,6 +4,7 @@
 - [SNES](https://github.com/MiSTer-LLAPI/SNES_MiSTer)
 - [Genesis](https://github.com/MiSTer-LLAPI/Genesis_MiSTer)
 - [Mega CD](https://github.com/MiSTer-LLAPI/MegaCD_MiSTer)
+- [Sega 32X](https://github.com/MiSTer-LLAPI/S32X_MiSTer)
 - [Neo Geo](https://github.com/MiSTer-LLAPI/NeoGeo_MiSTer)
 - [Sega Master System](https://github.com/MiSTer-LLAPI/SMS_MiSTer)
 - [Game Boy](https://github.com/MiSTer-LLAPI/Gameboy_MiSTer)
