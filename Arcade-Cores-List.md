@@ -8,3 +8,4 @@
 - [Irem M72](https://github.com/MiSTer-LLAPI/Arcade-IremM72_MiSTer)
 - [Joust2](https://github.com/MiSTer-LLAPI/Arcade-Joust2_MiSTer)
 - [MCR2](https://github.com/MiSTer-LLAPI/Arcade-MCR2_MiSTer)
+- [NinjaKun](https://github.com/MiSTer-LLAPI/Arcade-NinjaKun_MiSTer)
