@@ -9,3 +9,4 @@
 - [Joust2](https://github.com/MiSTer-LLAPI/Arcade-Joust2_MiSTer)
 - [MCR2](https://github.com/MiSTer-LLAPI/Arcade-MCR2_MiSTer)
 - [NinjaKun](https://github.com/MiSTer-LLAPI/Arcade-NinjaKun_MiSTer)
+- [BankPanic](https://github.com/MiSTer-LLAPI/Arcade-BankPanic_MiSTer)
