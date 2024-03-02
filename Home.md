@@ -14,4 +14,5 @@
 - [Turbografx-16](https://github.com/MiSTer-LLAPI/TurboGrafx16_MiSTer)
 - [Atari 7800](https://github.com/MiSTer-LLAPI/Atari7800_MiSTer)
 - [Atari Lynx](https://github.com/MiSTer-LLAPI/AtariLynx_MiSTer)
+- [Megadrive N](https://github.com/MiSTer-LLAPI/MegaDrive_MiSTer)
 - [Arcade cores](https://github.com/MiSTer-LLAPI/Updater_script_MiSTer/wiki/Arcade-Cores-List)
