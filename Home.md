@@ -15,4 +15,5 @@
 - [Atari 7800](https://github.com/MiSTer-LLAPI/Atari7800_MiSTer)
 - [Atari Lynx](https://github.com/MiSTer-LLAPI/AtariLynx_MiSTer)
 - [Megadrive N](https://github.com/MiSTer-LLAPI/MegaDrive_MiSTer)
+- [Playstation](https://github.com/MiSTer-LLAPI/PSX_MiSTer)
 - [Arcade cores](https://github.com/MiSTer-LLAPI/Updater_script_MiSTer/wiki/Arcade-Cores-List)
