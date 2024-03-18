@@ -14,5 +14,5 @@
 - [Atari Lynx](https://github.com/MiSTer-LLAPI/AtariLynx_MiSTer)
 - [Megadrive N](https://github.com/MiSTer-LLAPI/MegaDrive_MiSTer)
 - [Playstation](https://github.com/MiSTer-LLAPI/PSX_MiSTer)
-- [Nintendo 64](https://github.com/MiSTer-LLAPI/Mister64)
+- [Nintendo 64](https://github.com/MiSTer-LLAPI/N64_MiSTer)
 - [Arcade cores](https://github.com/MiSTer-LLAPI/Updater_script_MiSTer/wiki/Arcade-Cores-List)
