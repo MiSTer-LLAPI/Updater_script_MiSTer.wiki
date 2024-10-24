@@ -17,4 +17,5 @@
 - [Nintendo 64](https://github.com/MiSTer-LLAPI/N64_MiSTer)
 - [Nintendo 64 Turbo](https://github.com/MiSTer-LLAPI/N64_MiSTer/tree/turbo)
 - [Saturn](https://github.com/MiSTer-LLAPI/Saturn_MiSTer)
+- [ColecoVision](https://github.com/MiSTer-LLAPI/ColecoVision_MiSTer)
 - [Arcade cores](https://github.com/MiSTer-LLAPI/Updater_script_MiSTer/wiki/Arcade-Cores-List)
